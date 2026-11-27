@@ -6,3 +6,8 @@ Uploads/
 frontend/node_modules/
 frontend/dist/
 frontend/build/
+backend/node_modules
+backend/.envnode_modules
+.env
+backend/node_modules
+backend/.env
